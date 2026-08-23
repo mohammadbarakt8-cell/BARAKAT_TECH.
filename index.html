@@ -1,0 +1,3058 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Barakat IT Institute</title>
+
+
+    <!-- GOOGLE FONT -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <style>
+
+        /* =========================
+           RESET
+        ========================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            background: #f5f6fa;
+            color: #171923;
+        }
+
+        button,
+        input,
+        textarea {
+            font-family: inherit;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           HEADER
+        ========================== */
+
+        .header {
+
+            width: 100%;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #090b13,
+                    #151a2d,
+                    #292f55
+                );
+
+            color: white;
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+
+            box-shadow:
+                0 5px 25px rgba(0,0,0,0.20);
+        }
+
+
+        .header-container {
+
+            max-width: 1200px;
+
+            min-height: 90px;
+
+            margin: auto;
+
+            padding: 12px 25px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+        }
+
+
+        /* =========================
+           INSTITUTE NAME
+        ========================== */
+
+        .institute {
+
+            width: 300px;
+        }
+
+
+        .institute h2 {
+
+            font-size: 21px;
+
+            letter-spacing: 1px;
+
+            font-weight: 700;
+        }
+
+
+        .institute h2 span {
+
+            color: #7180ff;
+        }
+
+
+        .institute small {
+
+            color: #8b94b8;
+
+            letter-spacing: 4px;
+
+            font-size: 8px;
+        }
+
+
+        /* =========================
+           MB LOGO
+        ========================== */
+
+        .logo {
+
+            width: 68px;
+
+            height: 68px;
+
+            border-radius: 50%;
+
+            position: relative;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #6676ff,
+                    #9c5eff
+                );
+
+            box-shadow:
+                0 0 0 5px rgba(255,255,255,0.06),
+                0 10px 35px rgba(100,115,255,0.35);
+
+            font-size: 27px;
+
+            font-weight: 800;
+        }
+
+
+        .logo-m {
+
+            position: absolute;
+
+            left: 14px;
+
+            top: 16px;
+        }
+
+
+        .logo-b {
+
+            position: absolute;
+
+            right: 12px;
+
+            bottom: 12px;
+
+            color: #e2e5ff;
+        }
+
+
+        /* =========================
+           HEADER RIGHT
+        ========================== */
+
+        .header-right {
+
+            width: 300px;
+
+            display: flex;
+
+            justify-content: flex-end;
+
+            gap: 20px;
+        }
+
+
+        .header-right div {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 6px;
+
+            color: #d2d6e8;
+
+            font-size: 9px;
+        }
+
+
+        .header-right i {
+
+            color: #7887ff;
+
+            font-size: 15px;
+        }
+
+
+        /* =========================
+           HERO
+        ========================== */
+
+        .hero {
+
+            min-height: 360px;
+
+            padding: 70px 20px;
+
+            color: white;
+
+            display: flex;
+
+            align-items: center;
+
+            background:
+
+                radial-gradient(
+                    circle at 80% 20%,
+                    rgba(105,120,255,0.35),
+                    transparent 35%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #11162c,
+                    #293361
+                );
+        }
+
+
+        .hero-content {
+
+            width: 1150px;
+
+            max-width: 100%;
+
+            margin: auto;
+        }
+
+
+        .hero-small {
+
+            color: #a1abff;
+
+            font-size: 11px;
+
+            letter-spacing: 4px;
+        }
+
+
+        .hero h1 {
+
+            font-size: clamp(38px, 6vw, 62px);
+
+            line-height: 1.1;
+
+            margin: 12px 0;
+        }
+
+
+        .hero p {
+
+            max-width: 600px;
+
+            color: #c6cbe0;
+
+            font-size: 14px;
+
+            line-height: 1.8;
+        }
+
+
+        .hero-button {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            margin-top: 25px;
+
+            padding: 12px 20px;
+
+            border-radius: 8px;
+
+            background: #6979ff;
+
+            color: white;
+
+            font-size: 11px;
+
+            font-weight: 600;
+
+            text-decoration: none;
+        }
+
+
+        .hero-button:hover {
+
+            background: #5667ed;
+        }
+
+
+        /* =========================
+           COURSES
+        ========================== */
+
+        .courses {
+
+            padding: 75px 20px;
+        }
+
+
+        .section-title {
+
+            text-align: center;
+
+            margin-bottom: 45px;
+        }
+
+
+        .section-title span {
+
+            color: #6878ff;
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            letter-spacing: 3px;
+        }
+
+
+        .section-title h1 {
+
+            font-size: 32px;
+
+            margin: 8px 0;
+        }
+
+
+        .section-title p {
+
+            color: #858b9c;
+
+            font-size: 12px;
+        }
+
+
+        /* =========================
+           COURSES CONTAINER
+        ========================== */
+
+        .courses-container {
+
+            max-width: 1050px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, minmax(300px, 1fr));
+
+            gap: 25px;
+        }
+
+
+        /* =========================
+           COURSE CARD
+        ========================== */
+
+        .course-card {
+
+            background: white;
+
+            border-radius: 7px;
+
+            overflow: hidden;
+
+            border: 1px solid #e7e9ef;
+
+            box-shadow:
+                0 8px 30px rgba(35,43,70,0.10);
+
+            transition: 0.3s;
+        }
+
+
+        .course-card:hover {
+
+            transform: translateY(-6px);
+
+            box-shadow:
+                0 18px 40px rgba(35,43,70,0.15);
+        }
+
+
+        /* =========================
+           COURSE IMAGE
+        ========================== */
+
+        .course-image {
+
+            height: 225px;
+
+            position: relative;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #101010,
+                    #1c1c1c
+                );
+        }
+
+
+        /* =========================================
+           YOUR PHOTO
+           
+           IMPORTANT:
+           profile.jpg must be next to index.html
+        ========================================== */
+
+        .profile-photo {
+
+            position: absolute;
+
+            top: 14px;
+
+            left: 14px;
+
+            width: 62px;
+
+            height: 62px;
+
+            border-radius: 50%;
+
+            overflow: hidden;
+
+            border: 3px solid white;
+
+            background: #555;
+
+            z-index: 5;
+
+            box-shadow:
+                0 5px 15px rgba(0,0,0,0.5);
+        }
+
+
+        .profile-photo img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+            object-position: center;
+
+            display: block;
+        }
+
+
+        /* =========================
+           MB COURSE LOGO
+        ========================== */
+
+        .course-logo {
+
+            width: 115px;
+
+            height: 115px;
+
+            border-radius: 50%;
+
+            border: 3px solid white;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            position: relative;
+
+            color: white;
+
+            font-size: 45px;
+
+            font-weight: 800;
+
+            letter-spacing: -9px;
+
+            padding-right: 9px;
+
+            transform: rotate(-4deg);
+        }
+
+
+        .course-logo span:first-child {
+
+            margin-right: -8px;
+        }
+
+
+        .course-logo span:last-child {
+
+            color: #b5beff;
+        }
+
+
+        /* =========================
+           COURSE CONTENT
+        ========================== */
+
+        .course-content {
+
+            padding: 20px;
+        }
+
+
+        .course-category {
+
+            color: #6878ff;
+
+            font-size: 9px;
+
+            font-weight: 700;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 7px;
+        }
+
+
+        .course-content h2 {
+
+            font-size: 17px;
+
+            margin-bottom: 10px;
+
+            color: #141720;
+        }
+
+
+        .description {
+
+            color: #898f9f;
+
+            font-size: 10px;
+
+            line-height: 1.7;
+
+            min-height: 67px;
+        }
+
+
+        /* =========================
+           COURSE INFO
+        ========================== */
+
+        .course-info {
+
+            display: flex;
+
+            gap: 25px;
+
+            margin-top: 15px;
+        }
+
+
+        .info-item {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 6px;
+
+            color: #9297a5;
+
+            font-size: 10px;
+        }
+
+
+        .info-item i {
+
+            color: #9da2b0;
+        }
+
+
+        /* =========================
+           COURSE BOTTOM
+        ========================== */
+
+        .course-bottom {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 15px;
+
+            border-top: 1px solid #eeeeF2;
+
+            margin-top: 15px;
+
+            padding-top: 14px;
+        }
+
+
+        .register-button {
+
+            border: none;
+
+            border-radius: 4px;
+
+            background: #087fea;
+
+            color: white;
+
+            padding: 9px 13px;
+
+            font-size: 10px;
+
+            font-weight: 600;
+        }
+
+
+        .register-button:hover {
+
+            background: #056ac8;
+        }
+
+
+        .students {
+
+            margin-left: auto;
+
+            color: #9297a5;
+
+            font-size: 10px;
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 5px;
+        }
+
+
+        .price {
+
+            color: #8d92a0;
+
+            font-size: 11px;
+        }
+
+
+        .price strong {
+
+            color: #292e3d;
+
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           ADD COURSE
+        ========================== */
+
+        .add-course {
+
+            min-height: 450px;
+
+            width: 100%;
+
+            border: 2px dashed #c9cfdf;
+
+            border-radius: 7px;
+
+            background: white;
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: #333849;
+
+            transition: 0.3s;
+
+            appearance: none;
+
+            -webkit-appearance: none;
+        }
+
+
+        .add-course:hover {
+
+            border-color: #6878ff;
+
+            background: #fafbff;
+
+            transform: translateY(-6px);
+        }
+
+
+        .plus-circle {
+
+            width: 75px;
+
+            height: 75px;
+
+            border-radius: 50%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #6878ff,
+                    #9a5fff
+                );
+
+            color: white;
+
+            font-size: 30px;
+
+            margin-bottom: 18px;
+
+            box-shadow:
+                0 12px 30px rgba(104,120,255,0.25);
+        }
+
+
+        .add-course h2 {
+
+            font-size: 19px;
+
+            margin-bottom: 7px;
+        }
+
+
+        .add-course p {
+
+            color: #9399a8;
+
+            font-size: 10px;
+        }
+
+
+        /* =========================
+           WHY US
+        ========================== */
+
+        .why {
+
+            background: white;
+
+            padding: 70px 20px;
+        }
+
+
+        .features {
+
+            max-width: 1050px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 18px;
+        }
+
+
+        .feature {
+
+            background: #f8f9fc;
+
+            border-radius: 10px;
+
+            text-align: center;
+
+            padding: 25px 15px;
+        }
+
+
+        .feature-icon {
+
+            width: 50px;
+
+            height: 50px;
+
+            border-radius: 12px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background: #e9ecff;
+
+            color: #6878ff;
+
+            margin: auto auto 13px;
+        }
+
+
+        .feature h3 {
+
+            font-size: 13px;
+
+            margin-bottom: 7px;
+        }
+
+
+        .feature p {
+
+            color: #8c91a0;
+
+            font-size: 9px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =========================
+           CONTACT
+        ========================== */
+
+        .contact {
+
+            padding: 55px 20px;
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #151a34,
+                    #293361
+                );
+        }
+
+
+        .contact-container {
+
+            max-width: 1050px;
+
+            margin: auto;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            gap: 30px;
+        }
+
+
+        .contact-small {
+
+            color: #9da7ff;
+
+            font-size: 9px;
+
+            letter-spacing: 3px;
+        }
+
+
+        .contact h2 {
+
+            font-size: 28px;
+
+            margin: 7px 0;
+        }
+
+
+        .contact p {
+
+            color: #c3c8dc;
+
+            font-size: 11px;
+        }
+
+
+        .contact-details {
+
+            display: flex;
+
+            gap: 25px;
+        }
+
+
+        .contact-item {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            font-size: 10px;
+
+            color: #d0d4e4;
+        }
+
+
+        .contact-item i {
+
+            color: #8290ff;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        footer {
+
+            background: #090b13;
+
+            color: white;
+
+            padding: 30px 20px 15px;
+        }
+
+
+        .footer-container {
+
+            max-width: 1150px;
+
+            margin: auto;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 20px;
+        }
+
+
+        .footer-brand {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+        }
+
+
+        .footer-logo {
+
+            width: 45px;
+
+            height: 45px;
+
+            border-radius: 10px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #6878ff,
+                    #9a5fff
+                );
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 15px;
+
+            font-weight: 800;
+        }
+
+
+        .footer-brand h3 {
+
+            font-size: 13px;
+        }
+
+
+        .footer-brand p {
+
+            color: #7f869c;
+
+            font-size: 8px;
+        }
+
+
+        .footer-contact {
+
+            display: flex;
+
+            gap: 20px;
+
+            color: #aeb4c5;
+
+            font-size: 10px;
+        }
+
+
+        .footer-contact i {
+
+            color: #7a88ff;
+
+            margin-right: 5px;
+        }
+
+
+        .social {
+
+            display: flex;
+
+            gap: 7px;
+        }
+
+
+        .social a {
+
+            width: 32px;
+
+            height: 32px;
+
+            border-radius: 50%;
+
+            background: #171b29;
+
+            color: #c2c7d8;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            transition: 0.3s;
+        }
+
+
+        .social a:hover {
+
+            background: #6878ff;
+
+            color: white;
+        }
+
+
+        .copyright {
+
+            max-width: 1150px;
+
+            margin: 25px auto 0;
+
+            padding-top: 15px;
+
+            border-top: 1px solid #1b1f2d;
+
+            text-align: center;
+
+            color: #5f667b;
+
+            font-size: 8px;
+        }
+
+
+        /* =========================
+           MODAL
+        ========================== */
+
+        .modal {
+
+            display: none;
+
+            position: fixed;
+
+            inset: 0;
+
+            z-index: 9999;
+
+            background:
+                rgba(5,8,20,0.78);
+
+            backdrop-filter: blur(5px);
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding: 20px;
+        }
+
+
+        .modal.active {
+
+            display: flex;
+        }
+
+
+        .modal-box {
+
+            width: 440px;
+
+            max-width: 100%;
+
+            background: white;
+
+            border-radius: 15px;
+
+            padding: 30px;
+
+            position: relative;
+
+            box-shadow:
+                0 30px 80px rgba(0,0,0,0.3);
+
+            animation: popup .25s ease;
+        }
+
+
+        @keyframes popup {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    translateY(30px)
+                    scale(.96);
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0)
+                    scale(1);
+            }
+
+        }
+
+
+        .close-button {
+
+            position: absolute;
+
+            top: 15px;
+
+            right: 15px;
+
+            width: 34px;
+
+            height: 34px;
+
+            border: none;
+
+            border-radius: 50%;
+
+            background: #f0f2f7;
+
+            color: #555b6c;
+        }
+
+
+        .close-button:hover {
+
+            background: #e2e5ec;
+        }
+
+
+        .modal-icon {
+
+            width: 60px;
+
+            height: 60px;
+
+            border-radius: 15px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #6878ff,
+                    #9a5fff
+                );
+
+            color: white;
+
+            font-size: 22px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .modal-box h2 {
+
+            font-size: 22px;
+
+            margin-bottom: 5px;
+        }
+
+
+        .modal-box > p {
+
+            color: #888e9e;
+
+            font-size: 10px;
+
+            margin-bottom: 22px;
+        }
+
+
+        .form-group {
+
+            margin-bottom: 15px;
+        }
+
+
+        .form-group label {
+
+            display: block;
+
+            color: #363b4b;
+
+            font-size: 10px;
+
+            font-weight: 600;
+
+            margin-bottom: 6px;
+        }
+
+
+        .input-box {
+
+            height: 44px;
+
+            border: 1px solid #e0e3eb;
+
+            border-radius: 7px;
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            padding: 0 11px;
+        }
+
+
+        .input-box:focus-within {
+
+            border-color: #6878ff;
+
+            box-shadow:
+                0 0 0 3px
+                rgba(104,120,255,.08);
+        }
+
+
+        .input-box i {
+
+            color: #9298aa;
+
+            font-size: 12px;
+        }
+
+
+        .input-box input,
+        .input-box textarea {
+
+            width: 100%;
+
+            border: none;
+
+            outline: none;
+
+            background: transparent;
+
+            color: #252a3b;
+
+            font-size: 10px;
+        }
+
+
+        .textarea-box {
+
+            height: 80px;
+
+            align-items: flex-start;
+
+            padding-top: 11px;
+        }
+
+
+        .textarea-box textarea {
+
+            height: 60px;
+
+            resize: none;
+        }
+
+
+        .two-inputs {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 12px;
+        }
+
+
+        .submit-button {
+
+            width: 100%;
+
+            border: none;
+
+            border-radius: 7px;
+
+            padding: 12px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #6878ff,
+                    #975fff
+                );
+
+            color: white;
+
+            font-size: 11px;
+
+            font-weight: 600;
+
+            margin-top: 5px;
+        }
+
+
+        .submit-button:hover {
+
+            opacity: .9;
+        }
+
+
+        /* =========================
+           SUCCESS MESSAGE
+        ========================== */
+
+        .success {
+
+            position: fixed;
+
+            right: 20px;
+
+            bottom: 20px;
+
+            z-index: 11000;
+
+            width: 310px;
+
+            max-width: calc(100% - 40px);
+
+            padding: 14px;
+
+            background: white;
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 15px 45px rgba(0,0,0,.2);
+
+            display: none;
+
+            align-items: center;
+
+            gap: 10px;
+
+            border-left: 4px solid #28c76f;
+        }
+
+
+        .success.show {
+
+            display: flex;
+        }
+
+
+        .success i {
+
+            color: #28c76f;
+
+            font-size: 22px;
+        }
+
+
+        .success strong {
+
+            font-size: 11px;
+        }
+
+
+        .success p {
+
+            color: #858a98;
+
+            font-size: 9px;
+
+            margin-top: 3px;
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================== */
+
+        @media(max-width:850px) {
+
+            .header-right {
+
+                display: none;
+            }
+
+
+            .header-container {
+
+                justify-content: center;
+            }
+
+
+            .institute {
+
+                display: none;
+            }
+
+
+            .courses-container {
+
+                grid-template-columns: 1fr;
+
+                max-width: 480px;
+            }
+
+
+            .features {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+
+            .contact-container {
+
+                flex-direction: column;
+
+                align-items: flex-start;
+            }
+
+        }
+
+
+        @media(max-width:550px) {
+
+            .hero h1 {
+
+                font-size: 38px;
+            }
+
+
+            .features {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .footer-container {
+
+                flex-direction: column;
+            }
+
+
+            .footer-contact {
+
+                flex-direction: column;
+
+                text-align: center;
+            }
+
+
+            .two-inputs {
+
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="header">
+
+        <div class="header-container">
+
+
+            <!-- BARAKAT IT INSTITUTE -->
+
+            <div class="institute">
+
+                <h2>
+
+                    BARAKAT <span>IT</span>
+
+                </h2>
+
+                <small>
+
+                    INSTITUTE
+
+                </small>
+
+            </div>
+
+
+            <!-- MB LOGO -->
+
+            <div class="logo">
+
+                <span class="logo-m">
+                    M
+                </span>
+
+                <span class="logo-b">
+                    B
+                </span>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <div>
+
+                    <i class="fa-solid fa-laptop-code"></i>
+
+                    IT COURSES
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                    TRAINING
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-small">
+
+                WELCOME TO
+
+            </span>
+
+
+            <h1>
+
+                Barakat IT Institute
+
+            </h1>
+
+
+            <p>
+
+                Learn modern IT skills, build real projects
+                and prepare yourself for a successful digital future.
+
+            </p>
+
+
+            <a href="#courses"
+               class="hero-button">
+
+                Explore Courses
+
+                <i class="fa-solid fa-arrow-down"></i>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         COURSES
+    ====================================================== -->
+
+    <section class="courses"
+             id="courses">
+
+
+        <div class="section-title">
+
+            <span>
+
+                OUR COURSES
+
+            </span>
+
+
+            <h1>
+
+                Start Learning Today
+
+            </h1>
+
+
+            <p>
+
+                Professional IT courses designed for your future.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="courses-container"
+             id="coursesContainer">
+
+
+            <!-- =================================================
+                 HTML & CSS COURSE
+            ================================================== -->
+
+            <div class="course-card">
+
+
+                <!-- IMAGE -->
+
+                <div class="course-image">
+
+
+                    <!-- =========================================
+                         YOUR PERSONAL PHOTO
+
+                         PUT profile.jpg NEXT TO index.html
+                    ========================================== -->
+
+                    <div class="profile-photo">
+
+                        <img
+                            src="photo_2026-08-23_15-40-17.jpg"
+                            alt="Barakat IT">
+
+                    </div>
+
+
+                    <!-- MB LOGO -->
+
+                    <div class="course-logo">
+
+                        <span>
+                            M
+                        </span>
+
+                        <span>
+                            B
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- COURSE CONTENT -->
+
+                <div class="course-content">
+
+
+                    <div class="course-category">
+
+                        WEB DEVELOPMENT
+
+                    </div>
+
+
+                    <h2>
+
+                        HTML & CSS Course
+
+                    </h2>
+
+
+                    <p class="description">
+
+                        Master HTML and CSS and learn how to
+                        create modern, responsive and attractive
+                        websites from scratch.
+
+                    </p>
+
+
+                    <div class="course-info">
+
+
+                        <div class="info-item">
+
+                            <i class="fa-solid fa-users"></i>
+
+                            <span>
+
+                                56 Students
+
+                            </span>
+
+                        </div>
+
+
+                        <div class="info-item">
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            <span>
+
+                                30 Hours
+
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="course-bottom">
+
+
+                        <!-- REGISTER -->
+
+                        <button
+                            type="button"
+                            class="register-button"
+                            onclick="openRegister('HTML & CSS Course')">
+
+                            Course Info
+
+                        </button>
+
+
+                        <div class="students">
+
+                            <i class="fa-solid fa-user"></i>
+
+                            56
+
+                        </div>
+
+
+                        <!-- PRICE -->
+
+                        <div class="price">
+
+                            $
+
+                            <strong>
+
+                                200
+
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ADD COURSE BUTTON
+            ================================================== -->
+
+            <button
+                type="button"
+                class="add-course"
+                onclick="openAddCourse()">
+
+
+                <div class="plus-circle">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </div>
+
+
+                <h2>
+
+                    Add New Course
+
+                </h2>
+
+
+                <p>
+
+                    Click here to add another course
+
+                </p>
+
+
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         WHY CHOOSE US
+    ====================================================== -->
+
+    <section class="why">
+
+
+        <div class="section-title">
+
+            <span>
+
+                WHY CHOOSE US
+
+            </span>
+
+
+            <h1>
+
+                Learn With Barakat IT
+
+            </h1>
+
+        </div>
+
+
+        <div class="features">
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-code"></i>
+
+                </div>
+
+
+                <h3>
+
+                    Practical Learning
+
+                </h3>
+
+
+                <p>
+
+                    Learn through practical examples
+                    and real projects.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-chalkboard-user"></i>
+
+                </div>
+
+
+                <h3>
+
+                    Professional Courses
+
+                </h3>
+
+
+                <p>
+
+                    Learn modern skills from beginner
+                    to advanced level.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-certificate"></i>
+
+                </div>
+
+
+                <h3>
+
+                    Certificates
+
+                </h3>
+
+
+                <p>
+
+                    Receive a certificate after
+                    completing your course.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                </div>
+
+
+                <h3>
+
+                    Student Support
+
+                </h3>
+
+
+                <p>
+
+                    Get support during your
+                    learning journey.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CONTACT
+    ====================================================== -->
+
+    <section class="contact">
+
+        <div class="contact-container">
+
+
+            <div>
+
+                <span class="contact-small">
+
+                    CONTACT US
+
+                </span>
+
+
+                <h2>
+
+                    Ready To Start Learning?
+
+                </h2>
+
+
+                <p>
+
+                    Join Barakat IT Institute today.
+
+                </p>
+
+            </div>
+
+
+            <div class="contact-details">
+
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    0935868348
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    info@barakatit.com
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+
+        <div class="footer-container">
+
+
+            <div class="footer-brand">
+
+
+                <div class="footer-logo">
+
+                    MB
+
+                </div>
+
+
+                <div>
+
+                    <h3>
+
+                        BARAKAT IT INSTITUTE
+
+                    </h3>
+
+
+                    <p>
+
+                        Professional IT Education
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="footer-contact">
+
+
+                <span>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    0935868348
+
+                </span>
+
+
+                <span>
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    info@barakatit.com
+
+                </span>
+
+
+            </div>
+
+
+
+            <div class="social">
+
+
+                <a href="https://facebook.com"
+                   target="_blank">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                </a>
+
+
+                <a href="https://instagram.com"
+                   target="_blank">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+
+                <a href="https://telegram.org"
+                   target="_blank">
+
+                    <i class="fa-brands fa-telegram"></i>
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 Barakat IT Institute — All Rights Reserved
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         REGISTER MODAL
+    ====================================================== -->
+
+    <div
+        class="modal"
+        id="registerModal">
+
+
+        <div class="modal-box">
+
+
+            <button
+                type="button"
+                class="close-button"
+                onclick="closeRegister()">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+
+            <div class="modal-icon">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+            </div>
+
+
+            <h2>
+
+                Course Registration
+
+            </h2>
+
+
+            <p id="selectedCourse">
+
+                HTML & CSS Course
+
+            </p>
+
+
+
+            <form
+                onsubmit="registerStudent(event)">
+
+
+                <div class="form-group">
+
+                    <label>
+
+                        Full Name
+
+                    </label>
+
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-user"></i>
+
+
+                        <input
+                            type="text"
+                            id="studentName"
+                            placeholder="Enter your name"
+                            required>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>
+
+                        Phone Number
+
+                    </label>
+
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-phone"></i>
+
+
+                        <input
+                            type="tel"
+                            id="studentPhone"
+                            placeholder="0935868348"
+                            required>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>
+
+                        Email Address
+
+                    </label>
+
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+
+                        <input
+                            type="email"
+                            id="studentEmail"
+                            placeholder="example@email.com"
+                            required>
+
+                    </div>
+
+                </div>
+
+
+
+                <button
+                    type="submit"
+                    class="submit-button">
+
+                    Register Now
+
+                    <i class="fa-solid fa-check"></i>
+
+                </button>
+
+
+            </form>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         ADD COURSE MODAL
+    ====================================================== -->
+
+    <div
+        class="modal"
+        id="addCourseModal">
+
+
+        <div class="modal-box">
+
+
+            <button
+                type="button"
+                class="close-button"
+                onclick="closeAddCourse()">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+
+            <div class="modal-icon">
+
+                <i class="fa-solid fa-plus"></i>
+
+            </div>
+
+
+            <h2>
+
+                Add New Course
+
+            </h2>
+
+
+            <p>
+
+                Enter the information of your new course.
+
+            </p>
+
+
+
+            <form
+                onsubmit="addCourse(event)">
+
+
+                <div class="form-group">
+
+                    <label>
+
+                        Course Name
+
+                    </label>
+
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-book"></i>
+
+
+                        <input
+                            type="text"
+                            id="courseName"
+                            placeholder="Example: JavaScript Course"
+                            required>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>
+
+                        Course Description
+
+                    </label>
+
+
+                    <div class="input-box textarea-box">
+
+                        <i class="fa-solid fa-align-left"></i>
+
+
+                        <textarea
+                            id="courseDescription"
+                            placeholder="Write course description..."
+                            required></textarea>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="two-inputs">
+
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Price
+
+                        </label>
+
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-dollar-sign"></i>
+
+
+                            <input
+                                type="number"
+                                id="coursePrice"
+                                placeholder="200"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Students
+
+                        </label>
+
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-users"></i>
+
+
+                            <input
+                                type="number"
+                                id="courseStudents"
+                                placeholder="0"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <button
+                    type="submit"
+                    class="submit-button">
+
+                    Add Course
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </button>
+
+
+            </form>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         SUCCESS MESSAGE
+    ====================================================== -->
+
+    <div
+        class="success"
+        id="success">
+
+
+        <i class="fa-solid fa-circle-check"></i>
+
+
+        <div>
+
+            <strong>
+
+                Success
+
+            </strong>
+
+
+            <p id="successText">
+
+                Done successfully.
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+
+        /* =========================
+           OPEN ADD COURSE
+        ========================== */
+
+        function openAddCourse() {
+
+            document
+                .getElementById("addCourseModal")
+                .classList
+                .add("active");
+
+            document.body.style.overflow = "hidden";
+
+        }
+
+
+
+        /* =========================
+           CLOSE ADD COURSE
+        ========================== */
+
+        function closeAddCourse() {
+
+            document
+                .getElementById("addCourseModal")
+                .classList
+                .remove("active");
+
+            document.body.style.overflow = "auto";
+
+        }
+
+
+
+        /* =========================
+           OPEN REGISTER
+        ========================== */
+
+        function openRegister(courseName) {
+
+            document
+                .getElementById("selectedCourse")
+                .textContent = courseName;
+
+            document
+                .getElementById("registerModal")
+                .classList
+                .add("active");
+
+            document.body.style.overflow = "hidden";
+
+        }
+
+
+
+        /* =========================
+           CLOSE REGISTER
+        ========================== */
+
+        function closeRegister() {
+
+            document
+                .getElementById("registerModal")
+                .classList
+                .remove("active");
+
+            document.body.style.overflow = "auto";
+
+        }
+
+
+
+        /* =========================
+           ADD NEW COURSE
+        ========================== */
+
+        function addCourse(event) {
+
+            event.preventDefault();
+
+
+            const name =
+                document
+                    .getElementById("courseName")
+                    .value;
+
+
+            const description =
+                document
+                    .getElementById("courseDescription")
+                    .value;
+
+
+            const price =
+                document
+                    .getElementById("coursePrice")
+                    .value;
+
+
+            const students =
+                document
+                    .getElementById("courseStudents")
+                    .value;
+
+
+
+            const newCard =
+                document.createElement("div");
+
+
+            newCard.className =
+                "course-card";
+
+
+            newCard.innerHTML = `
+
+                <div class="course-image">
+
+                    <div class="profile-photo">
+
+                        <img
+                            src="profile.jpg"
+                            alt="Barakat IT">
+
+                    </div>
+
+
+                    <div class="course-logo">
+
+                        <span>M</span>
+
+                        <span>B</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="course-content">
+
+                    <div class="course-category">
+
+                        BARAKAT IT COURSE
+
+                    </div>
+
+
+                    <h2>
+
+                        ${name}
+
+                    </h2>
+
+
+                    <p class="description">
+
+                        ${description}
+
+                    </p>
+
+
+                    <div class="course-info">
+
+                        <div class="info-item">
+
+                            <i class="fa-solid fa-users"></i>
+
+                            <span>
+
+                                ${students} Students
+
+                            </span>
+
+                        </div>
+
+
+                        <div class="info-item">
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            <span>
+
+                                30 Hours
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="course-bottom">
+
+
+                        <button
+                            type="button"
+                            class="register-button"
+                            onclick="openRegister('${name}')">
+
+                            Course Info
+
+                        </button>
+
+
+                        <div class="students">
+
+                            <i class="fa-solid fa-user"></i>
+
+                            ${students}
+
+                        </div>
+
+
+                        <div class="price">
+
+                            $
+
+                            <strong>
+
+                                ${price}
+
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            `;
+
+
+
+            const container =
+                document.getElementById(
+                    "coursesContainer"
+                );
+
+
+            const addButton =
+                document.querySelector(
+                    ".add-course"
+                );
+
+
+            container.insertBefore(
+                newCard,
+                addButton
+            );
+
+
+            closeAddCourse();
+
+
+
+            document
+                .getElementById("courseName")
+                .value = "";
+
+
+            document
+                .getElementById("courseDescription")
+                .value = "";
+
+
+            document
+                .getElementById("coursePrice")
+                .value = "";
+
+
+            document
+                .getElementById("courseStudents")
+                .value = "";
+
+
+            showSuccess(
+                "The new course was added successfully."
+            );
+
+        }
+
+
+
+        /* =========================
+           REGISTER STUDENT
+        ========================== */
+
+        function registerStudent(event) {
+
+            event.preventDefault();
+
+
+            const name =
+                document
+                    .getElementById("studentName")
+                    .value;
+
+
+            const course =
+                document
+                    .getElementById("selectedCourse")
+                    .textContent;
+
+
+            closeRegister();
+
+
+            document
+                .getElementById("successText")
+                .textContent =
+                "Thank you " +
+                name +
+                "! You registered for " +
+                course +
+                ".";
+
+
+            showSuccess();
+
+
+            document
+                .getElementById("studentName")
+                .value = "";
+
+
+            document
+                .getElementById("studentPhone")
+                .value = "";
+
+
+            document
+                .getElementById("studentEmail")
+                .value = "";
+
+        }
+
+
+
+        /* =========================
+           SUCCESS
+        ========================== */
+
+        function showSuccess(message) {
+
+            const success =
+                document.getElementById(
+                    "success"
+                );
+
+
+            if (message) {
+
+                document
+                    .getElementById(
+                        "successText"
+                    )
+                    .textContent = message;
+
+            }
+
+
+            success.classList.add("show");
+
+
+            setTimeout(function () {
+
+                success.classList.remove("show");
+
+            }, 4000);
+
+        }
+
+
+
+        /* =========================
+           CLICK OUTSIDE MODAL
+        ========================== */
+
+        document
+            .getElementById("addCourseModal")
+            .addEventListener(
+                "click",
+                function(event) {
+
+                    if (
+                        event.target === this
+                    ) {
+
+                        closeAddCourse();
+
+                    }
+
+                }
+            );
+
+
+        document
+            .getElementById("registerModal")
+            .addEventListener(
+                "click",
+                function(event) {
+
+                    if (
+                        event.target === this
+                    ) {
+
+                        closeRegister();
+
+                    }
+
+                }
+            );
+
+
+
+        /* =========================
+           ESC KEY
+        ========================== */
+
+        document.addEventListener(
+            "keydown",
+            function(event) {
+
+                if (
+                    event.key === "Escape"
+                ) {
+
+                    closeAddCourse();
+
+                    closeRegister();
+
+                }
+
+            }
+        );
+
+
+    </script>
+
+
+</body>
+
+</html>
